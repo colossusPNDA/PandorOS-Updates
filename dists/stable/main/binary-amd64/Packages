@@ -1,22 +1,5 @@
 Package: pandor-desktop
 Architecture: amd64
-Version: 12.1.2
-Priority: optional
-Section: x11
-Maintainer: PandorOS <pandor@localhost>
-Provides: notification-daemon, sddm-theme, x-window-manager, polkit-1-auth-agent
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libpam0g (>= 0.99.7.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 13), libx11-6, libxcomposite1 (>= 1:0.4.6), libxfixes3, libxrandr2 (>= 2:1.5.0), picom, mesa-utils-bin, dex, xss-lock, udiskie, maim, xclip, x11-xserver-utils, xinput, xserver-xorg-input-libinput, dbus-x11, xsettingsd, procps, libnotify-bin, sound-theme-freedesktop, pipewire-bin, curl, xkbset, poppler-utils, file, python3, python3-dbus, python3-gi, gnome-keyring, libpam-gnome-keyring, xdg-user-dirs, libglib2.0-bin, gvfs, gvfs-fuse, gvfs-backends, network-manager, rfkill, wireplumber, brightnessctl, power-profiles-daemon, playerctl, pkexec, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, fonts-inter
-Filename: pool/pandor-desktop_12.1.2_amd64.deb
-Size: 331282
-MD5sum: 959daf30da87823fd57bb7615118d334
-SHA1: bafad1191466e6c152164b758dc40355f32b4b0b
-SHA256: a5d730a07b720f63b067a379183949b860f2d5aa146023e0f0cd98df55c759cd
-SHA512: bf3318a0d56dbe9435e6463d9b4a0c01ce654ef67c408723bc2ec54a766919fcebe84ca30666f51a5cec34b6a0cc4b71bbd6ceae5ec69886fa01eca7cbac8b81
-Description: PandorOS desktop
- Window manager, taskbar, Start, settings, files, app store and small programs.
-
-Package: pandor-desktop
-Architecture: amd64
 Version: 12.1.3
 Priority: optional
 Section: x11
@@ -49,6 +32,23 @@ SHA512: b6b0ab85db5a1714065007065be87f8d6beb1fc6a737ed0feef10008825bdd00a58e2c00
 Description: PandorOS desktop
  Window manager, taskbar, Start, settings, files, app store and small programs.
 
+Package: pandor-desktop
+Architecture: amd64
+Version: 12.3.0
+Priority: optional
+Section: x11
+Maintainer: PandorOS <pandor@localhost>
+Provides: notification-daemon, sddm-theme, x-window-manager, polkit-1-auth-agent
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libpam0g (>= 0.99.7.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 13), libx11-6, libxcomposite1 (>= 1:0.4.6), libxfixes3, libxrandr2 (>= 2:1.5.0), libxtst6 (>= 2:1.2.5), picom, mesa-utils-bin, dex, xss-lock, udiskie, maim, xclip, x11-xserver-utils, xinput, xserver-xorg-input-libinput, dbus-x11, xsettingsd, procps, libnotify-bin, sound-theme-freedesktop, pipewire-bin, curl, xkbset, pciutils, usbutils, iproute2, libsecret-tools, poppler-utils, ffmpegthumbnailer, 7zip, tesseract-ocr, tesseract-ocr-eng, restic, util-linux, file, python3, python3-dbus, python3-gi, gnome-keyring, libpam-gnome-keyring, libpam-runtime, libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-tcti-device0t64, xdg-user-dirs, libglib2.0-bin, gvfs, gvfs-fuse, gvfs-backends, network-manager, rfkill, wireplumber, brightnessctl, power-profiles-daemon, playerctl, pkexec, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, fonts-inter
+Filename: pool/pandor-desktop_12.3.0_amd64.deb
+Size: 434996
+MD5sum: 0dce4a321a18d91c818c129db8504e75
+SHA1: f6af29369a8f8db592a2a0d07a7d2ac70e210775
+SHA256: a6ea24ade4001e6e81df3c949bb988e42d7256ad24efd8f57566227f7daa9220
+SHA512: 08d7384cf561f61cccd87858dcf7e48eb13162e948c8c719592b6571d9f778d26205d7e66c84a5443b57b4620475a52c825cdf7e3c7e515d7f3124e090f67105
+Description: PandorOS desktop
+ Window manager, taskbar, Start, settings, files, app store and small programs.
+
 Package: pandor-face
 Architecture: amd64
 Version: 1.0
@@ -65,21 +65,21 @@ SHA512: 3b01ee0024ab8ef2477f1da69a6551b2ee2fe23398bec4e68c9d5d0bfb5ade31a9e6fc95
 Description: Face recognition for signing in to PandorOS
  Compares the person in front of the camera with the one who set it up. Nothing leaves the PC.
 
-Package: pandor-system
+Package: pandor-face
 Architecture: amd64
-Version: 12.1.2
+Version: 1.1
 Priority: optional
 Section: admin
 Maintainer: PandorOS <pandor@localhost>
-Depends: pandor-desktop (= 12.1.2), python3
-Filename: pool/pandor-system_12.1.2_amd64.deb
-Size: 8379598
-MD5sum: 12c7195a0cae4aa0d03fed008edae54a
-SHA1: aba9e21cd27b1c51b2493b5ca23baa71784bf102
-SHA256: d8d6b2524fb32b1a014bd3572f0724ce729843d3672e1f2802241951883cbd7d
-SHA512: e78156879ad377ce6f9b229e87c695b8ebb6caa8c838dd724cded42299fa3a8459cd2bae39d23412027906562d25f55f6f7095f431893938b970581699cc0189
-Description: PandorOS system files
- Settings, update source, logo and wallpaper of PandorOS.
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libjpeg62-turbo (>= 1.3.1), libopencv-core410 (>= 4.10.0+dfsg), libopencv-imgproc410 (>= 4.10.0+dfsg), libopencv-objdetect410 (>= 4.10.0+dfsg), libstdc++6 (>= 13.1), libv4l-0t64 (>= 0.5.0), pandor-system (>= 12.2.0)
+Filename: pool/pandor-face_1.1_amd64.deb
+Size: 35942884
+MD5sum: a534112f5a8a5ba760fa95cf10f3fb4f
+SHA1: 69f38a384e0b46f6487f19d6d18b7bd8b5595cea
+SHA256: 46e84b302b8b35bb13ce673dde8eaf3c93ef13b9a3e902e102d5ca8cf3100bd3
+SHA512: 3f71f014a78a0ccc76af23fe7796d7e0bf394f1a3b1747654a83c59c74b587f177804247a3ce0551590f7949d5f983c78963c57c6b83d5fa2ec1a85231146f83
+Description: Face recognition for signing in to PandorOS
+ Compares the person in front of the camera with the one who set it up. Nothing leaves the PC.
 
 Package: pandor-system
 Architecture: amd64
@@ -110,6 +110,23 @@ MD5sum: cbbb4a7b7f2fb3b45eb86261a86b3a59
 SHA1: 8ff3cecdd4b0f99da7fbcf891162a6b5280beeb2
 SHA256: 5cf79d94f94f93640af1131a0068d2475fb92c4deafa903b05653be725f60238
 SHA512: 3d2ed5c6715fa0700c04bf2df23cb2f156b6d4decf90309652c6fed18a1bbd46268b69396095858dc787cdb61c48d0182733a1ea225313e775c26446c9d389b5
+Description: PandorOS system files
+ Settings, update source, logo and wallpaper of PandorOS.
+
+Package: pandor-system
+Architecture: amd64
+Version: 12.3.0
+Priority: optional
+Section: admin
+Maintainer: PandorOS <pandor@localhost>
+Depends: pandor-desktop (= 12.3.0), python3, rsync, busybox, initramfs-tools, powermgmt-base
+Breaks: pandor-face (<< 1.1)
+Filename: pool/pandor-system_12.3.0_amd64.deb
+Size: 8396868
+MD5sum: c6bb68759846bf5edfed20b5bab2706e
+SHA1: cda4ca0c0900594620da0c0a4cf03e19dbff4109
+SHA256: 63b621b2cd50bef81933423987ed73cfe91f39f652a738575ff83eede2725d51
+SHA512: 0c4c38178ce4d7d522334f839718659971ac0c9ea9781f2d436516ae01619b988366f485a348bc1fb4cfc91223367e9765bdff922929f30d7d5d47bec1d51051
 Description: PandorOS system files
  Settings, update source, logo and wallpaper of PandorOS.
 
