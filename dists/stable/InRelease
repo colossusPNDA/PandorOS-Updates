@@ -5,26 +5,26 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Wed, 30 Dec 2026 18:10:31 +0000
+Date: Wed, 30 Dec 2026 19:06:25 +0000
 Label: PandorOS
 Origin: PandorOS
 Suite: stable
 MD5Sum:
- ca8a538e4a8bb3551a9cbcc566660bd8            16458 main/binary-amd64/Packages
- fc31e830881603cf162f0f6757433580             3982 main/binary-amd64/Packages.gz
+ 304bd526718d71c1aa2788216c7f9d31            17689 main/binary-amd64/Packages
+ 2f780cff724326bf388aa16f708e4314             4249 main/binary-amd64/Packages.gz
 SHA1:
- bb2a02142fbe1b2478c5c51762eaeb0782ec2780            16458 main/binary-amd64/Packages
- 435b5e0cb3bd53c86f811c8a2d09537c1ad7d40e             3982 main/binary-amd64/Packages.gz
+ b4061df27942fe73da9d797f948bbfdfd275e2d0            17689 main/binary-amd64/Packages
+ dd333122b3265ad8b34ba75d57b21efcaf3e7390             4249 main/binary-amd64/Packages.gz
 SHA256:
- d90d5a6c9baf131b8193217c652a019fbcb01fb64a44c8619df00b0d0f074d90            16458 main/binary-amd64/Packages
- abcbfe10ac3d3d39e74fee218403cfe843c7e2ff910a68b398b638db966a8f9e             3982 main/binary-amd64/Packages.gz
+ 997f598d83fef3689aa85ede075252dc9289c03e58d5e5aad9bfa13afd85f1da            17689 main/binary-amd64/Packages
+ 2a03ba0e4c0444c66a007356f99f2c27bc1699196b1f8bd9656bb44adfdabb73             4249 main/binary-amd64/Packages.gz
 SHA512:
- 00bfc067d0c38c5d1958f4d51fb03478a344167a4653a376925560781963d28fae529f0f2c354a1e697d3f0fe543327d8a3f97d4f0a71b2c671d542b895359c3            16458 main/binary-amd64/Packages
- 2dc4340d87870c2cb0ddd95194e154da13f2f83609c3364c3680a1210f768dffce51399c0c8ec7a0aa072c4c65bbd86e67401d96871c034f28f0a567b46108e4             3982 main/binary-amd64/Packages.gz
+ fb4ff936445d6612c0d82a4ef18aa83d49d1b663d590649735fded3ed35ca20a34220a56b183b61dee5dd87b01ecf4739e8092d8fc0515d484e18683b2048f44            17689 main/binary-amd64/Packages
+ 7137038e56ba51338b9030d197a891bccec3882f12716f1cc424611dd60f2488b74145e09e731e8d72c1f0aa7dea6ac164d4dab5a9b8702b09d37fa4eee7c66b             4249 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTtgJXsSqBOoZ5m0Jw4vFo5vGIdIQUCazVJFwAKCRA4vFo5vGId
-IctPAP4jsBihx7o+3kitlVWlfRxEN/PFFxesf0pmV4ar/hRxngEAybTTuijdSI1J
-pmB2ZshDl8vUMh/4E/T2z2iIndG80wM=
-=5IIT
+iHUEARYKAB0WIQTtgJXsSqBOoZ5m0Jw4vFo5vGIdIQUCazVWMQAKCRA4vFo5vGId
+IcL3AP4nlthnYxklUWWoguqTrYyv771D7KkKPRfVqV1hDmxtewD+PURn4olXpNAI
+lqlKzwQKMQcbV+A+1JGsRjXbNltlJQc=
+=R1zK
 -----END PGP SIGNATURE-----

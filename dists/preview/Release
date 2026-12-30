@@ -1,0 +1,20 @@
+Acquire-By-Hash: yes
+Architectures: amd64
+Codename: preview
+Components: main
+Date: Wed, 30 Dec 2026 19:06:25 +0000
+Label: PandorOS
+Origin: PandorOS
+Suite: preview
+MD5Sum:
+ 304bd526718d71c1aa2788216c7f9d31            17689 main/binary-amd64/Packages
+ 2f780cff724326bf388aa16f708e4314             4249 main/binary-amd64/Packages.gz
+SHA1:
+ b4061df27942fe73da9d797f948bbfdfd275e2d0            17689 main/binary-amd64/Packages
+ dd333122b3265ad8b34ba75d57b21efcaf3e7390             4249 main/binary-amd64/Packages.gz
+SHA256:
+ 997f598d83fef3689aa85ede075252dc9289c03e58d5e5aad9bfa13afd85f1da            17689 main/binary-amd64/Packages
+ 2a03ba0e4c0444c66a007356f99f2c27bc1699196b1f8bd9656bb44adfdabb73             4249 main/binary-amd64/Packages.gz
+SHA512:
+ fb4ff936445d6612c0d82a4ef18aa83d49d1b663d590649735fded3ed35ca20a34220a56b183b61dee5dd87b01ecf4739e8092d8fc0515d484e18683b2048f44            17689 main/binary-amd64/Packages
+ 7137038e56ba51338b9030d197a891bccec3882f12716f1cc424611dd60f2488b74145e09e731e8d72c1f0aa7dea6ac164d4dab5a9b8702b09d37fa4eee7c66b             4249 main/binary-amd64/Packages.gz
