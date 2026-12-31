@@ -1,23 +1,5 @@
 Package: pandor-desktop
 Architecture: amd64
-Version: 12.4.6
-Priority: optional
-Section: x11
-Maintainer: PandorOS <pandor@localhost>
-Provides: notification-daemon, sddm-theme, x-window-manager, polkit-1-auth-agent
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libpam0g (>= 0.99.7.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 13), libx11-6, libxcomposite1 (>= 1:0.4.6), libxfixes3, libxrandr2 (>= 2:1.5.0), libxtst6 (>= 2:1.2.5), picom, mesa-utils-bin, dex, xss-lock, udiskie, maim, xclip, x11-xserver-utils, xinput, xserver-xorg-input-libinput, dbus-x11, xsettingsd, procps, libnotify-bin, sound-theme-freedesktop, pipewire-bin, curl, xkbset, orca, pciutils, usbutils, iproute2, libsecret-tools, poppler-utils, ffmpegthumbnailer, 7zip, tesseract-ocr, tesseract-ocr-eng, restic, util-linux, file, python3, python3-dbus, python3-gi, gnome-keyring, libpam-gnome-keyring, libpam-runtime, libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-tcti-device0t64, xdg-user-dirs, libglib2.0-bin, gvfs, gvfs-fuse, gvfs-backends, network-manager, rfkill, wireplumber, brightnessctl, power-profiles-daemon, playerctl, pkexec, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, fonts-inter
-Replaces: pandor-system (<< 12.4.6)
-Filename: pool/pandor-desktop_12.4.6_amd64.deb
-Size: 445932
-MD5sum: 8dd4803348405d668f0e640a9515d66c
-SHA1: 98e19b0681e41dadfcf5470f91752f330cc880b5
-SHA256: c9e72a9bf0a3f573413716320f209a5946ded340993df4d13a6d70746bc99fc9
-SHA512: 39205ffaf2cf632ffab6526ac60bb96088eb8303474adb345a98db93dcac1e9b21106e43d04248adddafbb280aad32175d73b9f7aea4cd3f1390e7448bcb774f
-Description: PandorOS desktop
- Window manager, taskbar, Start, settings, files, app store and small programs.
-
-Package: pandor-desktop
-Architecture: amd64
 Version: 12.4.7
 Priority: optional
 Section: x11
@@ -52,6 +34,24 @@ SHA512: 9c3d585a0da5d1b1575fec71be5e0331a727926a79f645babf90cd99fc511e944a76e212
 Description: PandorOS desktop
  Window manager, taskbar, Start, settings, files, app store and small programs.
 
+Package: pandor-desktop
+Architecture: amd64
+Version: 12.4.9
+Priority: optional
+Section: x11
+Maintainer: PandorOS <pandor@localhost>
+Provides: notification-daemon, sddm-theme, x-window-manager, polkit-1-auth-agent
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libpam0g (>= 0.99.7.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 13), libx11-6, libxcomposite1 (>= 1:0.4.6), libxfixes3, libxrandr2 (>= 2:1.5.0), libxtst6 (>= 2:1.2.5), picom, mesa-utils-bin, dex, xss-lock, udiskie, maim, xclip, x11-xserver-utils, xinput, xserver-xorg-input-libinput, dbus-x11, xsettingsd, procps, libnotify-bin, sound-theme-freedesktop, pipewire-bin, curl, xkbset, orca, pciutils, usbutils, iproute2, libsecret-tools, poppler-utils, ffmpegthumbnailer, 7zip, tesseract-ocr, tesseract-ocr-eng, restic, util-linux, file, python3, python3-dbus, python3-gi, gnome-keyring, libpam-gnome-keyring, libpam-runtime, libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-tcti-device0t64, xdg-user-dirs, libglib2.0-bin, gvfs, gvfs-fuse, gvfs-backends, network-manager, rfkill, wireplumber, brightnessctl, power-profiles-daemon, playerctl, pkexec, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, fonts-inter
+Replaces: pandor-system (<< 12.4.9)
+Filename: pool/pandor-desktop_12.4.9_amd64.deb
+Size: 446440
+MD5sum: ce24c94def4f916ae8009da10dfe7633
+SHA1: 0dfbf3411f2c135e3fd955f48a7f6f1b0823826e
+SHA256: 72cd5445750d55ab147aa82daea3a35465595ae0bfe7667f8d020225140a3855
+SHA512: 56a652ff66f38bc79822870c995703d373c59c88ae097aea7ad098da0f003aaf782925101e439ed364583105d071dcd6b000a12a32c1beb152e1149149539d81
+Description: PandorOS desktop
+ Window manager, taskbar, Start, settings, files, app store and small programs.
+
 Package: pandor-face
 Architecture: amd64
 Version: 1.0
@@ -83,84 +83,6 @@ SHA256: 46e84b302b8b35bb13ce673dde8eaf3c93ef13b9a3e902e102d5ca8cf3100bd3
 SHA512: 3f71f014a78a0ccc76af23fe7796d7e0bf394f1a3b1747654a83c59c74b587f177804247a3ce0551590f7949d5f983c78963c57c6b83d5fa2ec1a85231146f83
 Description: Face recognition for signing in to PandorOS
  Compares the person in front of the camera with the one who set it up. Nothing leaves the PC.
-
-Package: pandor-system
-Architecture: amd64
-Version: 12.4.6
-Priority: optional
-Section: admin
-Maintainer: PandorOS <pandor@localhost>
-Depends: pandor-desktop (= 12.4.6), python3, rsync, busybox, initramfs-tools, powermgmt-base
-Breaks: pandor-face (<< 1.1)
-Filename: pool/pandor-system_12.4.6_amd64.deb
-Size: 8404008
-MD5sum: 845be91606f5e258b836923206d5936f
-SHA1: d50ad8d56e503b45b489ec4d273a9f2934b84dfc
-SHA256: f0a84799ec1a44b34b01b3b4182db806ad572ddc682beaca75b7accb30dbb581
-SHA512: 5a00c6fe8a67cc0224090e7ee878ae4a32e24dc973e9af09e1331125e04a42ccfc48a1565a623e54f3da0c71b9ea4e54bf0dcb9ce5cbab7684d5f8292138b4ce
-Description: PandorOS system files
- Settings, update source, logo and wallpaper of PandorOS.
-News:
- 12.4.6 2026-12-30 Fixed Settings launch
- - Windows Programs settings now loads its compatibility heading correctly
- .
- 12.4.5 2026-12-30 Fixed the interrupted update and separated the Start and OS icons
- - The panda system icon and clover Start icon now have separate package names
- - Existing installations can replace the conflicting file and finish the update
- .
- 12.4.4 2026-12-30 Interrupted updates now repair in dependency order
- - Update repair installs missing package dependencies before configuring an interrupted system update
- - Settings offers a Repair button when PandorOS update history shows an incomplete update
- - Updated six system icons to match the supplied PandorOS artwork
- .
- 12.4.3 2026-12-30 Better recovery, clearer compatibility, and a more polished desktop
- - Settings can make a recovery USB from ISO parts after checking the supplied SHA-256 checksum
- - Updates have stable and early-release channels, with an explicit promotion step
- - Windows Programs shows what was tested and what is unsupported
- - Hardware reports show the PC model and BIOS version without serial numbers or network details
- - Accessibility includes the Orca screen reader, and the app icons follow the new PandorOS artwork
- .
- 12.4.2 2026-12-30 A clearer desktop and working text documents
- - Start, the taskbar and system panels have a calmer, more consistent layout
- - The default app shortcuts are less crowded; every installed app stays available in All apps
- - New text documents open in Pandor Notes
- .
- 12.4.1 2026-12-30 More reliable recovery, file transfers, and display changes
- - Restore points keep the newest copy for each day, and update history keeps its package details
- - Setup cleans up safely if installation is interrupted
- - File transfers keep the original if it changes while being copied
- - Explorer handles inaccessible folders and display changes more reliably
- .
- 12.4.0 2026-12-30 Updates tell you what is in them
- - Settings shows what is new in an update before you install it, how much is downloaded, and whether the PC has to restart
- - Security updates, programs and system parts are listed separately
- - Update history: what was installed and when, also what PandorOS installed by itself
- - A message after the restart says that the update is in, and opens the summary
- .
- 12.3.0 2026-12-30 Safer start, better Explorer, and a picture while you set up your face
- - Face setup shows what the camera sees, and tells you when it is too dark or you are too far away
- - After a failed start the startup menu opens by itself, so that you can go back to an earlier state
- - An update that a power cut interrupted is finished at the next start
- - Explorer has tabs and two folders side by side. Copying can be paused, and goes on when you close the window
- - New pages in Settings for security, and for hardware and drivers
- - Backups follow a plan and are checked
- - New installations with an encrypted drive start reliably and faster
- .
- 12.2.0 2026-12-29 Sign in with a PIN or your face, and undo for the whole system
- - Restore points: go back when something breaks, even when the PC no longer starts
- - Sign-in with a PIN, or with your face on PCs with a camera
- - Backup of your files, clipboard history, and search inside files
- - Remote help with WallDesk
- .
- 12.1.3 2026-12-29 No more questions for a keyring password
- .
- 12.1.2 2026-12-29 One clipboard for files
- - Copy files in one program and paste them in another; Ctrl+V works in Terminal
- .
- 12.1.1 2026-12-29 Network like in Windows
- - Connect to servers by their address, as in Windows
- - Windows programs show their own icon. Pointer size and colour can be changed
- - The PC starts without a monitor
 
 Package: pandor-system
 Architecture: amd64
@@ -330,24 +252,6 @@ News:
  - Windows programs show their own icon. Pointer size and colour can be changed
  - The PC starts without a monitor
 
-Package: pandor-desktop
-Architecture: amd64
-Version: 12.4.9
-Priority: optional
-Section: x11
-Maintainer: PandorOS <pandor@localhost>
-Provides: notification-daemon, sddm-theme, x-window-manager, polkit-1-auth-agent
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libpam0g (>= 0.99.7.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 13), libx11-6, libxcomposite1 (>= 1:0.4.6), libxfixes3, libxrandr2 (>= 2:1.5.0), libxtst6 (>= 2:1.2.5), picom, mesa-utils-bin, dex, xss-lock, udiskie, maim, xclip, x11-xserver-utils, xinput, xserver-xorg-input-libinput, dbus-x11, xsettingsd, procps, libnotify-bin, sound-theme-freedesktop, pipewire-bin, curl, xkbset, orca, pciutils, usbutils, iproute2, libsecret-tools, poppler-utils, ffmpegthumbnailer, 7zip, tesseract-ocr, tesseract-ocr-eng, restic, util-linux, file, python3, python3-dbus, python3-gi, gnome-keyring, libpam-gnome-keyring, libpam-runtime, libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-tcti-device0t64, xdg-user-dirs, libglib2.0-bin, gvfs, gvfs-fuse, gvfs-backends, network-manager, rfkill, wireplumber, brightnessctl, power-profiles-daemon, playerctl, pkexec, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, fonts-inter
-Replaces: pandor-system (<< 12.4.9)
-Filename: preview/pool/pandor-desktop_12.4.9_amd64.deb
-Size: 446440
-MD5sum: ce24c94def4f916ae8009da10dfe7633
-SHA1: 0dfbf3411f2c135e3fd955f48a7f6f1b0823826e
-SHA256: 72cd5445750d55ab147aa82daea3a35465595ae0bfe7667f8d020225140a3855
-SHA512: 56a652ff66f38bc79822870c995703d373c59c88ae097aea7ad098da0f003aaf782925101e439ed364583105d071dcd6b000a12a32c1beb152e1149149539d81
-Description: PandorOS desktop
- Window manager, taskbar, Start, settings, files, app store and small programs.
-
 Package: pandor-system
 Architecture: amd64
 Version: 12.4.9
@@ -356,7 +260,7 @@ Section: admin
 Maintainer: PandorOS <pandor@localhost>
 Depends: pandor-desktop (= 12.4.9), python3, rsync, busybox, initramfs-tools, powermgmt-base
 Breaks: pandor-face (<< 1.1)
-Filename: preview/pool/pandor-system_12.4.9_amd64.deb
+Filename: pool/pandor-system_12.4.9_amd64.deb
 Size: 8405310
 MD5sum: 4b41ca9fce932e6210e4091cb8f0ad87
 SHA1: 4e017ee3e150c650ed1e558fc2f1663510a9987f
