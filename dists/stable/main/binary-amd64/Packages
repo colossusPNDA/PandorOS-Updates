@@ -1,22 +1,5 @@
 Package: pandor-desktop
 Architecture: amd64
-Version: 12.4.4
-Priority: optional
-Section: x11
-Maintainer: PandorOS <pandor@localhost>
-Provides: notification-daemon, sddm-theme, x-window-manager, polkit-1-auth-agent
-Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libpam0g (>= 0.99.7.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 13), libx11-6, libxcomposite1 (>= 1:0.4.6), libxfixes3, libxrandr2 (>= 2:1.5.0), libxtst6 (>= 2:1.2.5), picom, mesa-utils-bin, dex, xss-lock, udiskie, maim, xclip, x11-xserver-utils, xinput, xserver-xorg-input-libinput, dbus-x11, xsettingsd, procps, libnotify-bin, sound-theme-freedesktop, pipewire-bin, curl, xkbset, orca, pciutils, usbutils, iproute2, libsecret-tools, poppler-utils, ffmpegthumbnailer, 7zip, tesseract-ocr, tesseract-ocr-eng, restic, util-linux, file, python3, python3-dbus, python3-gi, gnome-keyring, libpam-gnome-keyring, libpam-runtime, libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-tcti-device0t64, xdg-user-dirs, libglib2.0-bin, gvfs, gvfs-fuse, gvfs-backends, network-manager, rfkill, wireplumber, brightnessctl, power-profiles-daemon, playerctl, pkexec, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, fonts-inter
-Filename: pool/pandor-desktop_12.4.4_amd64.deb
-Size: 445898
-MD5sum: b68a334601a8126929245a07c9ce13ae
-SHA1: d5dc26189a5968a8a110ee7c5f0c4fb9bb0a3d78
-SHA256: a4fab52cd1ef2da947e9702a4bfd2c588a903612c2c4d1580909670ce8bf7dc8
-SHA512: 101c6bb8ad0bad71c639f55f8e88be261f10fa058b729147c1236da08a8d34068a3eeeed8c52da92c71385f7b1e3142e2f3057d1570f65a47eff35b02f0f7fc8
-Description: PandorOS desktop
- Window manager, taskbar, Start, settings, files, app store and small programs.
-
-Package: pandor-desktop
-Architecture: amd64
 Version: 12.4.5
 Priority: optional
 Section: x11
@@ -51,6 +34,24 @@ SHA512: 39205ffaf2cf632ffab6526ac60bb96088eb8303474adb345a98db93dcac1e9b21106e43
 Description: PandorOS desktop
  Window manager, taskbar, Start, settings, files, app store and small programs.
 
+Package: pandor-desktop
+Architecture: amd64
+Version: 12.4.7
+Priority: optional
+Section: x11
+Maintainer: PandorOS <pandor@localhost>
+Provides: notification-daemon, sddm-theme, x-window-manager, polkit-1-auth-agent
+Depends: libc6 (>= 2.34), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libpam0g (>= 0.99.7.1), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libstdc++6 (>= 13), libx11-6, libxcomposite1 (>= 1:0.4.6), libxfixes3, libxrandr2 (>= 2:1.5.0), libxtst6 (>= 2:1.2.5), picom, mesa-utils-bin, dex, xss-lock, udiskie, maim, xclip, x11-xserver-utils, xinput, xserver-xorg-input-libinput, dbus-x11, xsettingsd, procps, libnotify-bin, sound-theme-freedesktop, pipewire-bin, curl, xkbset, orca, pciutils, usbutils, iproute2, libsecret-tools, poppler-utils, ffmpegthumbnailer, 7zip, tesseract-ocr, tesseract-ocr-eng, restic, util-linux, file, python3, python3-dbus, python3-gi, gnome-keyring, libpam-gnome-keyring, libpam-runtime, libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-tcti-device0t64, xdg-user-dirs, libglib2.0-bin, gvfs, gvfs-fuse, gvfs-backends, network-manager, rfkill, wireplumber, brightnessctl, power-profiles-daemon, playerctl, pkexec, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, fonts-inter
+Replaces: pandor-system (<< 12.4.7)
+Filename: pool/pandor-desktop_12.4.7_amd64.deb
+Size: 446436
+MD5sum: bc83694af5404bf52d5d399c4c2c035c
+SHA1: 94b90a06183d4ca96b693660cad0b524228ea644
+SHA256: 817ac13082db911c77e9a6e6e51e5982a00d59d6a1cbb4979e2aac5df6f991f5
+SHA512: 8b4a8338d0bd167c1e15040c3eb9c3dbc7f8f3bd245711e29613b5bf17e29d429fecc0b4166c323914f7488a51474e9b6e4939050b4bf814a2a48513a2d82634
+Description: PandorOS desktop
+ Window manager, taskbar, Start, settings, files, app store and small programs.
+
 Package: pandor-face
 Architecture: amd64
 Version: 1.0
@@ -82,77 +83,6 @@ SHA256: 46e84b302b8b35bb13ce673dde8eaf3c93ef13b9a3e902e102d5ca8cf3100bd3
 SHA512: 3f71f014a78a0ccc76af23fe7796d7e0bf394f1a3b1747654a83c59c74b587f177804247a3ce0551590f7949d5f983c78963c57c6b83d5fa2ec1a85231146f83
 Description: Face recognition for signing in to PandorOS
  Compares the person in front of the camera with the one who set it up. Nothing leaves the PC.
-
-Package: pandor-system
-Architecture: amd64
-Version: 12.4.4
-Priority: optional
-Section: admin
-Maintainer: PandorOS <pandor@localhost>
-Depends: pandor-desktop (= 12.4.4), python3, rsync, busybox, initramfs-tools, powermgmt-base
-Breaks: pandor-face (<< 1.1)
-Filename: pool/pandor-system_12.4.4_amd64.deb
-Size: 8403682
-MD5sum: 1056bdda0b915822dc78803f83b6144f
-SHA1: 378e11e6ef9c7e563959ca81e5557345767993dd
-SHA256: 0065664612d7be056b170ac6c4bee3b1d27b1c206a5535214ccd5d93c7b1dda8
-SHA512: 345f7d500fe49c589de5aca37000e52e7d2a8cb8d779af5b0e2a71ed26daa01b63803f60411e6cf3591da4ed5e745ce6cd52f664c409c92e9b43b69e028e4dbd
-Description: PandorOS system files
- Settings, update source, logo and wallpaper of PandorOS.
-News:
- 12.4.4 2026-12-30 Interrupted updates now repair in dependency order
- - Update repair installs missing package dependencies before configuring an interrupted system update
- - Settings offers a Repair button when PandorOS update history shows an incomplete update
- - Updated six system icons to match the supplied PandorOS artwork
- .
- 12.4.3 2026-12-30 Better recovery, clearer compatibility, and a more polished desktop
- - Settings can make a recovery USB from ISO parts after checking the supplied SHA-256 checksum
- - Updates have stable and early-release channels, with an explicit promotion step
- - Windows Programs shows what was tested and what is unsupported
- - Hardware reports show the PC model and BIOS version without serial numbers or network details
- - Accessibility includes the Orca screen reader, and the app icons follow the new PandorOS artwork
- .
- 12.4.2 2026-12-30 A clearer desktop and working text documents
- - Start, the taskbar and system panels have a calmer, more consistent layout
- - The default app shortcuts are less crowded; every installed app stays available in All apps
- - New text documents open in Pandor Notes
- .
- 12.4.1 2026-12-30 More reliable recovery, file transfers, and display changes
- - Restore points keep the newest copy for each day, and update history keeps its package details
- - Setup cleans up safely if installation is interrupted
- - File transfers keep the original if it changes while being copied
- - Explorer handles inaccessible folders and display changes more reliably
- .
- 12.4.0 2026-12-30 Updates tell you what is in them
- - Settings shows what is new in an update before you install it, how much is downloaded, and whether the PC has to restart
- - Security updates, programs and system parts are listed separately
- - Update history: what was installed and when, also what PandorOS installed by itself
- - A message after the restart says that the update is in, and opens the summary
- .
- 12.3.0 2026-12-30 Safer start, better Explorer, and a picture while you set up your face
- - Face setup shows what the camera sees, and tells you when it is too dark or you are too far away
- - After a failed start the startup menu opens by itself, so that you can go back to an earlier state
- - An update that a power cut interrupted is finished at the next start
- - Explorer has tabs and two folders side by side. Copying can be paused, and goes on when you close the window
- - New pages in Settings for security, and for hardware and drivers
- - Backups follow a plan and are checked
- - New installations with an encrypted drive start reliably and faster
- .
- 12.2.0 2026-12-29 Sign in with a PIN or your face, and undo for the whole system
- - Restore points: go back when something breaks, even when the PC no longer starts
- - Sign-in with a PIN, or with your face on PCs with a camera
- - Backup of your files, clipboard history, and search inside files
- - Remote help with WallDesk
- .
- 12.1.3 2026-12-29 No more questions for a keyring password
- .
- 12.1.2 2026-12-29 One clipboard for files
- - Copy files in one program and paste them in another; Ctrl+V works in Terminal
- .
- 12.1.1 2026-12-29 Network like in Windows
- - Connect to servers by their address, as in Windows
- - Windows programs show their own icon. Pointer size and colour can be changed
- - The PC starts without a monitor
 
 Package: pandor-system
 Architecture: amd64
@@ -246,6 +176,88 @@ SHA512: 5a00c6fe8a67cc0224090e7ee878ae4a32e24dc973e9af09e1331125e04a42ccfc48a156
 Description: PandorOS system files
  Settings, update source, logo and wallpaper of PandorOS.
 News:
+ 12.4.6 2026-12-30 Fixed Settings launch
+ - Windows Programs settings now loads its compatibility heading correctly
+ .
+ 12.4.5 2026-12-30 Fixed the interrupted update and separated the Start and OS icons
+ - The panda system icon and clover Start icon now have separate package names
+ - Existing installations can replace the conflicting file and finish the update
+ .
+ 12.4.4 2026-12-30 Interrupted updates now repair in dependency order
+ - Update repair installs missing package dependencies before configuring an interrupted system update
+ - Settings offers a Repair button when PandorOS update history shows an incomplete update
+ - Updated six system icons to match the supplied PandorOS artwork
+ .
+ 12.4.3 2026-12-30 Better recovery, clearer compatibility, and a more polished desktop
+ - Settings can make a recovery USB from ISO parts after checking the supplied SHA-256 checksum
+ - Updates have stable and early-release channels, with an explicit promotion step
+ - Windows Programs shows what was tested and what is unsupported
+ - Hardware reports show the PC model and BIOS version without serial numbers or network details
+ - Accessibility includes the Orca screen reader, and the app icons follow the new PandorOS artwork
+ .
+ 12.4.2 2026-12-30 A clearer desktop and working text documents
+ - Start, the taskbar and system panels have a calmer, more consistent layout
+ - The default app shortcuts are less crowded; every installed app stays available in All apps
+ - New text documents open in Pandor Notes
+ .
+ 12.4.1 2026-12-30 More reliable recovery, file transfers, and display changes
+ - Restore points keep the newest copy for each day, and update history keeps its package details
+ - Setup cleans up safely if installation is interrupted
+ - File transfers keep the original if it changes while being copied
+ - Explorer handles inaccessible folders and display changes more reliably
+ .
+ 12.4.0 2026-12-30 Updates tell you what is in them
+ - Settings shows what is new in an update before you install it, how much is downloaded, and whether the PC has to restart
+ - Security updates, programs and system parts are listed separately
+ - Update history: what was installed and when, also what PandorOS installed by itself
+ - A message after the restart says that the update is in, and opens the summary
+ .
+ 12.3.0 2026-12-30 Safer start, better Explorer, and a picture while you set up your face
+ - Face setup shows what the camera sees, and tells you when it is too dark or you are too far away
+ - After a failed start the startup menu opens by itself, so that you can go back to an earlier state
+ - An update that a power cut interrupted is finished at the next start
+ - Explorer has tabs and two folders side by side. Copying can be paused, and goes on when you close the window
+ - New pages in Settings for security, and for hardware and drivers
+ - Backups follow a plan and are checked
+ - New installations with an encrypted drive start reliably and faster
+ .
+ 12.2.0 2026-12-29 Sign in with a PIN or your face, and undo for the whole system
+ - Restore points: go back when something breaks, even when the PC no longer starts
+ - Sign-in with a PIN, or with your face on PCs with a camera
+ - Backup of your files, clipboard history, and search inside files
+ - Remote help with WallDesk
+ .
+ 12.1.3 2026-12-29 No more questions for a keyring password
+ .
+ 12.1.2 2026-12-29 One clipboard for files
+ - Copy files in one program and paste them in another; Ctrl+V works in Terminal
+ .
+ 12.1.1 2026-12-29 Network like in Windows
+ - Connect to servers by their address, as in Windows
+ - Windows programs show their own icon. Pointer size and colour can be changed
+ - The PC starts without a monitor
+
+Package: pandor-system
+Architecture: amd64
+Version: 12.4.7
+Priority: optional
+Section: admin
+Maintainer: PandorOS <pandor@localhost>
+Depends: pandor-desktop (= 12.4.7), python3, rsync, busybox, initramfs-tools, powermgmt-base
+Breaks: pandor-face (<< 1.1)
+Filename: pool/pandor-system_12.4.7_amd64.deb
+Size: 8404920
+MD5sum: 6b5212d8bf4c81396e4bd2155dbdf78d
+SHA1: 5efbdd26f6a5fad68eccb4582ea9fc8b3079b391
+SHA256: 4774ab194808d84ae9f0d6272740ee0ce1f566f162be3aad5202561a8ee651e1
+SHA512: c6deabe1b831c4b9a2b9db7d90c7aba49f15278baca4384b5bae58f6c40470f1632162c29d2288e8faf69e509f12182236bcd3e396bdc352f871572f580c9595
+Description: PandorOS system files
+ Settings, update source, logo and wallpaper of PandorOS.
+News:
+ 12.4.7 2026-12-31 Repaired update status and broader Windows app options
+ - Settings offers update repair only while the package system still needs it; recovered failures are marked repaired in history
+ - Windows program failures can open Bottles for separate Wine and Proton runners
+ .
  12.4.6 2026-12-30 Fixed Settings launch
  - Windows Programs settings now loads its compatibility heading correctly
  .
