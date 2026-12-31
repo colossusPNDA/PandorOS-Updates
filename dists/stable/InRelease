@@ -5,7 +5,7 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Thu, 31 Dec 2026 15:35:11 +0000
+Date: Thu, 31 Dec 2026 17:10:33 +0000
 Label: PandorOS
 Origin: PandorOS
 Suite: stable
@@ -23,8 +23,8 @@ SHA512:
  7c4fd938443e85c6fa6ce6b537970e26e3e3d17412a0af3e4dd4bcd0572248722939d7059ac4668d73e7ecf86ff499a14d67875ddf0cdf86acd1c394206a4b0a             4670 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTtgJXsSqBOoZ5m0Jw4vFo5vGIdIQUCazZ2LwAKCRA4vFo5vGId
-IcGEAPoCmmbbzDFbmUfC5BtGibBc27xv348kPmi2X9pKqV+xswEA4L35WLrrzZ8u
-b4Gzx39DIIqZiVJyNd8V1MiA7xKTLAA=
-=GNHa
+iHUEARYKAB0WIQTtgJXsSqBOoZ5m0Jw4vFo5vGIdIQUCazaMiQAKCRA4vFo5vGId
+IYBlAP0e0MqO4pZm/cx0b17FfrkkhD4qQ0uLRsHyhnXVnBqEwQD/aZzl1xwlt981
+Ei9LHrF9jADYPStFyKp55wMWb5YO4gk=
+=biHv
 -----END PGP SIGNATURE-----
