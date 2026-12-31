@@ -5,26 +5,26 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: preview
 Components: main
-Date: Thu, 31 Dec 2026 17:17:23 +0000
+Date: Thu, 31 Dec 2026 19:07:48 +0000
 Label: PandorOS
 Origin: PandorOS
 Suite: preview
 MD5Sum:
- 707320f9cd86bd23573ebcba45ade337            22113 main/binary-amd64/Packages
- 78766d352325e07ec7dc02f5093b945e             4783 main/binary-amd64/Packages.gz
+ 8176e9b185b311c79ac76170bb30927b            29425 main/binary-amd64/Packages
+ d8a78d4af681b5bf4adb7212cb3d1eb0             5358 main/binary-amd64/Packages.gz
 SHA1:
- 40b8c59e15a4ae32f74daafab36d506afa49f268            22113 main/binary-amd64/Packages
- d9cd635c3f1127b46d0baa0829f5dd2ec0a6ffdd             4783 main/binary-amd64/Packages.gz
+ 307a3e7653afc3ab4bf67452f16a87ec2381f119            29425 main/binary-amd64/Packages
+ 6a6e88998951aa403d1432c8cf61860a26905512             5358 main/binary-amd64/Packages.gz
 SHA256:
- 0e4cf29ea9be6be140b80d10db6724aa8bfffacd09391d84f941b268e49782d7            22113 main/binary-amd64/Packages
- 61d3ca28d3c3531915730ce99256969011e8cd4349043f18b020cf337fce9758             4783 main/binary-amd64/Packages.gz
+ d4a7d870c56e15bab299a9328fee4ef9f8e27bc3c5f51d35d1f2a3b9876911c1            29425 main/binary-amd64/Packages
+ abb44f427c8abbe5d2d88ffe19908cca3ec593a3b5cf09dfcf9046c37b43ee67             5358 main/binary-amd64/Packages.gz
 SHA512:
- 9201eb80687511b19b500715c2fa811e35d3b9f086a86f960d1e4187924cfb58c8e8a40b1ec1c055359d15c2ea8874eaab22c20a5a113fb682ea806aa8d4afbb            22113 main/binary-amd64/Packages
- 079facbe04366ad2e2bbfa57033a3d1b2ffe3e0db688cc7d4aaa3adf0e976938f87e5fefc9cdef0a1e7939ae970a9133e4d08f3bc40713d64bd1aff987bee828             4783 main/binary-amd64/Packages.gz
+ 32da23fd424aa49fea413724b8eddedc15e105760a72eb3d831fd876e0f2756b4e2d370009921ad170f7504d7c1fb3080fd433d94aca7c8748b77296e1f1184c            29425 main/binary-amd64/Packages
+ f8a74105c28f867c1db5454afefb95736777519fad5df8fa61946a6ceee4084aa4c7303e6864f0ef59f823f568f5c71c3a6617eead96fa0f269c8c5a0da3bfae             5358 main/binary-amd64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQTtgJXsSqBOoZ5m0Jw4vFo5vGIdIQUCazaOIwAKCRA4vFo5vGId
-IQJfAP9Ape05IWCozuoIquL5wUDIGsiD9d4vXYOe8otdyHIRsAEA/sjWNiYXrMhq
-cwopJXtfc1zAQ/CnRVTjT2v7H4cBBww=
-=RNnP
+iHUEARYKAB0WIQTtgJXsSqBOoZ5m0Jw4vFo5vGIdIQUCazaoBAAKCRA4vFo5vGId
+IZE6APsFqS3Qr4hxoe+BuN2fyDOTzcW34P+NjfCE9s762IbkAgEA+b/LbwtAVqcz
+mSh5BsiBm7cWvuzDwyY0GT+uKl158Qo=
+=Zb5w
 -----END PGP SIGNATURE-----
