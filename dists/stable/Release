@@ -2,19 +2,19 @@ Acquire-By-Hash: yes
 Architectures: amd64
 Codename: stable
 Components: main
-Date: Fri, 01 Jan 2027 03:24:48 +0000
+Date: Fri, 01 Jan 2027 20:22:50 +0000
 Label: PandorOS
 Origin: PandorOS
 Suite: stable
 MD5Sum:
- 94ad1e9bb038ac929b626aafcbe5b09e             9755 main/binary-amd64/Packages
- 8d6a1df2e7716464214ef11a6f03c6f6             4200 main/binary-amd64/Packages.gz
+ 86c3e96fcd3357f0030f8a58972cb9f9            18832 main/binary-amd64/Packages
+ 23b72a5dbc860a563af7a1e64713c89d             5167 main/binary-amd64/Packages.gz
 SHA1:
- 6d01e84928d4da8d3c7c53b2fc648dbaf03ec9e7             9755 main/binary-amd64/Packages
- 19d6cc140e6487764f578a0018b09d8676b4aa07             4200 main/binary-amd64/Packages.gz
+ 7021fb16b71522caed0f5481051631ecd7d5e304            18832 main/binary-amd64/Packages
+ 43743acb959a115ce438c9a8fae2a2cecc622348             5167 main/binary-amd64/Packages.gz
 SHA256:
- 26e13819de3c56399a8d2ee0198400cd02c0b4015c8ef139e7d699bb7f34630d             9755 main/binary-amd64/Packages
- 85e122524af9d2cbe5e3d78c29e499df6f63cfcf33d755afeb58be44911606f3             4200 main/binary-amd64/Packages.gz
+ e52c30ebe5b786f5cc2a6ab76b0ae9291cf7659630dd1d910e485a2d4566e63b            18832 main/binary-amd64/Packages
+ 7f7f9a35bbfca633902cf868130dd6dd112fd6651ac7fad5bd0006f6760fd197             5167 main/binary-amd64/Packages.gz
 SHA512:
- 8eb627347beda15455894178f01087f99a4458bb9e0fdbdc555da22349a116b87b7ce3eb695bc5744d820204901385fcfb52c43c5272ddf6bb8df0f0c4c983ca             9755 main/binary-amd64/Packages
- ef15e5adc201facabe44b3784b16aa3f2b8c834f7f6e9d031fb9836d2f54666c8da45c0ed36799b6f9278148178d94d35465883c6caadb85e60c4fce854438ff             4200 main/binary-amd64/Packages.gz
+ 92f047f9f7a708dd6719df366b1b3edd49cdf52e231cf264efaf53ea5cf8f1c8c0adf59ea6825845a428b7a171b1dbe922b712b6217da2976d4cdc10608c3b92            18832 main/binary-amd64/Packages
+ 10ff57c71b16ae5238f13da5c1d10ebf0ac7388bcca4e43dc0aa8a2cbfdb8b68033a62416aad20a3e9f58c39b25c6b7f5399c679091c40458b1baf6417226a28             5167 main/binary-amd64/Packages.gz

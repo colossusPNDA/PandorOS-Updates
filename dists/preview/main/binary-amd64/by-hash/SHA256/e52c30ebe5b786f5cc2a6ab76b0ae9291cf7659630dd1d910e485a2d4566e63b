@@ -16,6 +16,24 @@ SHA512: 6f9bf8ad43cee6cccbce6b448be0256b1ce761d4310eced2e7d129ebede1731009bf7d75
 Description: PandorOS desktop
  Wayland compositor, taskbar, Start, settings, files, app store and small programs.
 
+Package: pandor-desktop
+Architecture: amd64
+Version: 12.6.0
+Priority: optional
+Section: x11
+Maintainer: PandorOS <pandor@localhost>
+Provides: notification-daemon, sddm-theme, xserver, polkit-1-auth-agent
+Depends: libavcodec61 (>= 7:7.1), libavutil59 (>= 7:7.1), libc6 (>= 2.38), libgcc-s1 (>= 3.0), libglib2.0-0t64 (>= 2.80.0), libinput10 (>= 0.21.0), libpam0g (>= 0.99.7.1), libpixman-1-0 (>= 0.11.2), libpolkit-agent-1-0 (>= 0.99), libpolkit-gobject-1-0 (>= 0.94), libqt6core6t64 (>= 6.8.2), libqt6dbus6 (>= 6.8.2), libqt6gui6 (>= 6.4.0), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6quickcontrols2-6 (>= 6.6.0), libssl3t64 (>= 3.0.0), libstdc++6 (>= 11), libswscale8 (>= 7:7.1), libwayland-client0 (>= 1.20.0), libwayland-server0 (>= 1.14.91), libwlroots-0.18 (>= 0.18.0), libx11-6, libxkbcommon0 (>= 0.5.0), qt6-base-private-abi (= 6.8.2), qt6-declarative-private-abi (= 6.8.2), avahi-daemon, xwayland, qt6-wayland, xdg-desktop-portal, xdg-desktop-portal-wlr, xdg-desktop-portal-gtk, mesa-utils-bin, dex, udiskie, x11-xserver-utils, dbus-x11, xsettingsd, procps, libnotify-bin, sound-theme-freedesktop, pipewire-bin, curl, orca, pciutils, usbutils, iproute2, libsecret-tools, poppler-utils, ffmpegthumbnailer, 7zip, tesseract-ocr, tesseract-ocr-eng, restic, util-linux, file, python3, python3-dbus, python3-gi, gnome-keyring, libpam-gnome-keyring, libpam-runtime, libtss2-esys-3.0.2-0t64, libtss2-mu-4.0.1-0t64, libtss2-rc0t64, libtss2-tcti-device0t64, xdg-user-dirs, libglib2.0-bin, gvfs, gvfs-fuse, gvfs-backends, network-manager, rfkill, wireplumber, brightnessctl, power-profiles-daemon, playerctl, pkexec, qt6-svg-plugins, qml6-module-qtquick, qml6-module-qtquick-window, qml6-module-qtquick-controls, qml6-module-qtquick-templates, qml6-module-qtquick-layouts, qml6-module-qtqml-workerscript, qml6-module-qtquick-dialogs, fonts-inter
+Replaces: pandor-system (<< 12.6.0)
+Filename: pool/pandor-desktop_12.6.0_amd64.deb
+Size: 690698
+MD5sum: 7a999b46f610e42753cdc461b01db02a
+SHA1: fb02d88e2977558a7186ae332ffa90264ba77502
+SHA256: 80babc9f472419ab0fa048dedd7c50d6c19730d9b59b248eab69bd5d99d5ad5d
+SHA512: 37f7c4c09f3efbc6f0bffad68d2f336e45bb654386780e942b4dd31a9059845fb2a0898f37863fa734dce3e1d6ed7f2397347148b408caad81f75e8740c55f95
+Description: PandorOS desktop
+ Wayland compositor, taskbar, Start, settings, files, app store and small programs.
+
 Package: pandor-face
 Architecture: amd64
 Version: 1.0
@@ -65,6 +83,115 @@ SHA512: b9932d2859ae4d375cf05084effff6e62ce5740d6b0b412b91ff6d2372d109358e82b0cf
 Description: PandorOS system files
  Settings, update source, logo and wallpaper of PandorOS.
 News:
+ 12.5.0 2026-12-31 The desktop runs on Wayland
+ - The desktop, the sign-in screen and Setup now run on PandorOS's own screen program; restart the PC to finish this update
+ - Online updates are signed with a new key from this version on
+ - Several screens have to be arranged once more in Settings, Display
+ - Remote help and WallDesk may show no picture of this screen for now
+ - A USB stick can be unplugged as soon as copying says it is done
+ - An older Recycle Bin on the desktop gets the new picture
+ - Switching between the light and dark look no longer restarts the taskbar now and then
+ .
+ 12.4.9 2026-12-31 Starts with Secure Boot after the PC forgets its list of systems
+ - A PC whose firmware was reset, or a drive moved to another PC, now starts PandorOS with Secure Boot on
+ - Start files of other systems, such as Windows, are left alone
+ .
+ 12.4.8 2026-12-31 PandorOS is a Linux distribution under its own name
+ - Programs and system reports now see PandorOS, based on Debian, instead of plain Debian
+ - Security updates from Debian keep arriving as before
+ .
+ 12.4.7 2026-12-31 Repaired update status and broader Windows app options
+ - Settings offers update repair only while the package system still needs it; recovered failures are marked repaired in history
+ - Windows program failures can open Bottles for separate Wine and Proton runners
+ .
+ 12.4.6 2026-12-30 Fixed Settings launch
+ - Windows Programs settings now loads its compatibility heading correctly
+ .
+ 12.4.5 2026-12-30 Fixed the interrupted update and separated the Start and OS icons
+ - The panda system icon and clover Start icon now have separate package names
+ - Existing installations can replace the conflicting file and finish the update
+ .
+ 12.4.4 2026-12-30 Interrupted updates now repair in dependency order
+ - Update repair installs missing package dependencies before configuring an interrupted system update
+ - Settings offers a Repair button when PandorOS update history shows an incomplete update
+ - Updated six system icons to match the supplied PandorOS artwork
+ .
+ 12.4.3 2026-12-30 Better recovery, clearer compatibility, and a more polished desktop
+ - Settings can make a recovery USB from ISO parts after checking the supplied SHA-256 checksum
+ - Updates have stable and early-release channels, with an explicit promotion step
+ - Windows Programs shows what was tested and what is unsupported
+ - Hardware reports show the PC model and BIOS version without serial numbers or network details
+ - Accessibility includes the Orca screen reader, and the app icons follow the new PandorOS artwork
+ .
+ 12.4.2 2026-12-30 A clearer desktop and working text documents
+ - Start, the taskbar and system panels have a calmer, more consistent layout
+ - The default app shortcuts are less crowded; every installed app stays available in All apps
+ - New text documents open in Pandor Notes
+ .
+ 12.4.1 2026-12-30 More reliable recovery, file transfers, and display changes
+ - Restore points keep the newest copy for each day, and update history keeps its package details
+ - Setup cleans up safely if installation is interrupted
+ - File transfers keep the original if it changes while being copied
+ - Explorer handles inaccessible folders and display changes more reliably
+ .
+ 12.4.0 2026-12-30 Updates tell you what is in them
+ - Settings shows what is new in an update before you install it, how much is downloaded, and whether the PC has to restart
+ - Security updates, programs and system parts are listed separately
+ - Update history: what was installed and when, also what PandorOS installed by itself
+ - A message after the restart says that the update is in, and opens the summary
+ .
+ 12.3.0 2026-12-30 Safer start, better Explorer, and a picture while you set up your face
+ - Face setup shows what the camera sees, and tells you when it is too dark or you are too far away
+ - After a failed start the startup menu opens by itself, so that you can go back to an earlier state
+ - An update that a power cut interrupted is finished at the next start
+ - Explorer has tabs and two folders side by side. Copying can be paused, and goes on when you close the window
+ - New pages in Settings for security, and for hardware and drivers
+ - Backups follow a plan and are checked
+ - New installations with an encrypted drive start reliably and faster
+ .
+ 12.2.0 2026-12-29 Sign in with a PIN or your face, and undo for the whole system
+ - Restore points: go back when something breaks, even when the PC no longer starts
+ - Sign-in with a PIN, or with your face on PCs with a camera
+ - Backup of your files, clipboard history, and search inside files
+ - Remote help with WallDesk
+ .
+ 12.1.3 2026-12-29 No more questions for a keyring password
+ .
+ 12.1.2 2026-12-29 One clipboard for files
+ - Copy files in one program and paste them in another; Ctrl+V works in Terminal
+ .
+ 12.1.1 2026-12-29 Network like in Windows
+ - Connect to servers by their address, as in Windows
+ - Windows programs show their own icon. Pointer size and colour can be changed
+ - The PC starts without a monitor
+
+Package: pandor-system
+Architecture: amd64
+Version: 12.6.0
+Priority: optional
+Section: admin
+Maintainer: PandorOS <pandor@localhost>
+Depends: pandor-desktop (= 12.6.0), python3, rsync, curl, gpgv, busybox, initramfs-tools, powermgmt-base
+Breaks: pandor-face (<< 1.1)
+Filename: pool/pandor-system_12.6.0_amd64.deb
+Size: 8423870
+MD5sum: 7ddb2cae23d2df56c7eead64b988bc7c
+SHA1: 511b6f7cb9cefb1ab8bf07aacb0ad2a1fa10f3b4
+SHA256: ea150619c24a4ca7d3d2adb954cc17dd417ec62d1d3adcbd891bed40d36f78b4
+SHA512: 6cf868430477806cf43e005c4e691bec150e6a3d379171495a9ba2c90ad9ab347ce9160439fc48a1a119b2240ee1915a627cfa5139793fc78304d64606517101
+Description: PandorOS system files
+ Settings, update source, logo and wallpaper of PandorOS.
+News:
+ 12.6.0 2027-01-01 Remote Desktop
+ - Remote Desktop, a new program: see and use another PandorOS PC in a window or on the full screen
+ - Get help in Settings, Remote help: a code for one PC, and you are asked before anybody sees your screen
+ - PCs you trust can connect at any time, if you switch that on
+ - The connection is encrypted and goes straight from one PC to the other; it does not need an account or a server
+ - PandorOS can now be one signed whole that nothing can change or leave half updated. Settings, Updates and recovery, changes a PC over; the PandorOS of today stays in the startup menu
+ - The special keys of laptops work: touchpad, microphone, keyboard light, camera, airplane mode and the second screen (also Windows+P)
+ - Pandor Explorer: drag a box around files with the mouse to select them
+ - Programs that come as .deb open with a click and install from Settings, Apps
+ .
  12.5.0 2026-12-31 The desktop runs on Wayland
  - The desktop, the sign-in screen and Setup now run on PandorOS's own screen program; restart the PC to finish this update
  - Online updates are signed with a new key from this version on
